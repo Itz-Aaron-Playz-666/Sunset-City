@@ -1,0 +1,25 @@
+{
+  "name": "C# (.NET) Dev Container",
+  // Use a Microsoft-provided image for C# development
+  "image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
+  
+  // Configure VS Code specific settings
+  "customizations": {
+    "vscode": {
+      // Add the IDs of extensions you want installed when the container is created
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.csdevkit"
+      ]
+    }
+  },
+
+  // Forward the port the app runs on to your local machine
+  "forwardPorts": [5000,3000],
+
+  // Run commands after the container is created, for example, restoring dependencies
+  "postCreateCommand": "dotnet restore",
+
+  // Mount your local source code into the container
+  "workspaceFolder": "/Sunset-City"
+}
